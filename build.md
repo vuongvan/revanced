@@ -1,18 +1,15 @@
-Music-Morphe: 9.35.54  
-YouTube-Morphe: 21.35.448  
-YouTube-Revanced: 21.35.448  
+YouTube-Morphe: 21.40.166  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
 
 [revanced-magisk-module](https://github.com/j-hc/revanced-magisk-module)
   
-Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
+Patches: MorpheApp/morphe-patches/patches-2.9.0-dev.3.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.3)
 
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar  
-Patches: MorpheApp/morphe-patches/patches-2.9.0-dev.1.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.9.0-dev.1)  
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    
 
 Skipped:  
 Patches: anddea/revanced-patches/patches-5.0.0.reseam    
+Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp    
